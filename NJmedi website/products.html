@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>제품소개 - NJ MEDI</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo" onclick="goToHome()">
+                <img src="./assets/icons/njmed_log2.png" alt="NJ MEDI" id="logoImg">
+            </div>
+            <ul class="nav-menu">
+                <li onclick="goToAbout()">회사소개</li>
+                <li onclick="goToProducts()">제품소개</li>
+            </ul>
+            <div class="search-container">
+                <input type="text" class="search-input" placeholder="제품 검색...">
+                <button class="search-btn">🔍</button>
+            </div>
+            <button class="login-btn" onclick="showLogin()">로그인</button>
+        </nav>
+    </header>
+
+    <main>
+        <div class="products-content">
+            <h2 class="section-title">전체 제품</h2>
+            
+            <div class="category-filter">
+                <button class="filter-btn active" onclick="filterProducts('all')">전체</button>
+                <button class="filter-btn" onclick="filterProducts('implant')">임플란트</button>
+                <button class="filter-btn" onclick="filterProducts('tools')">치과기구</button>
+                <button class="filter-btn" onclick="filterProducts('materials')">재료</button>
+            </div>
+
+            <div class="products-grid" id="productsGrid">
+                <div class="product-card" data-category="implant">
+                    <div class="product-image">🦷</div>
+                    <div class="product-info">
+                        <div class="product-name">프리미엄 임플란트</div>
+                        <div class="product-desc">최신 기술로 제작된 고품질 임플란트</div>
+                    </div>
+                </div>
+                <div class="product-card" data-category="implant">
+                    <div class="product-image">🦷</div>
+                    <div class="product-info">
+                        <div class="product-name">스탠다드 임플란트</div>
+                        <div class="product-desc">일반적인 치료용 임플란트</div>
+                    </div>
+                </div>
+                <div class="product-card" data-category="tools">
+                    <div class="product-image">🔧</div>
+                    <div class="product-info">
+                        <div class="product-name">치과용 핸드피스</div>
+                        <div class="product-desc">고성능 치과용 핸드피스</div>
+                    </div>
+                </div>
+                <div class="product-card" data-category="tools">
+                    <div class="product-image">✂️</div>
+                    <div class="product-info">
+                        <div class="product-name">치과용 가위</div>
+                        <div class="product-desc">정밀한 치과 시술용 가위</div>
+                    </div>
+                </div>
+                <div class="product-card" data-category="tools">
+                    <div class="product-image">🔧</div>
+                    <div class="product-info">
+                        <div class="product-name">스케일러 세트</div>
+                        <div class="product-desc">치석 제거용 전문 도구</div>
+                    </div>
+                </div>
+                <div class="product-card" data-category="materials">
+                    <div class="product-image">💊</div>
+                    <div class="product-info">
+                        <div class="product-name">치과용 레진</div>
+                        <div class="product-desc">고품질 복합 레진 재료</div>
+                    </div>
+                </div>
+                <div class="product-card" data-category="materials">
+                    <div class="product-image">🧪</div>
+                    <div class="product-info">
+                        <div class="product-name">인상재</div>
+                        <div class="product-desc">정확한 인상 채득용 재료</div>
+                    </div>
+                </div>
+                <div class="product-card" data-category="materials">
+                    <div class="product-image">💉</div>
+                    <div class="product-info">
+                        <div class="product-name">치과용 마취제</div>
+                        <div class="product-desc">안전한 국소 마취제</div>
+                    </div>
+                </div>
+                <div class="product-card" data-category="implant">
+                    <div class="product-image">🦷</div>
+                    <div class="product-info">
+                        <div class="product-name">미니 임플란트</div>
+                        <div class="product-desc">소형 치아용 임플란트</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NJ MEDI - 치과 전문 제품</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo" onclick="goToHome()">
+                <img src="./assets/icons/njmed_log2.png" alt="NJ MEDI" id="logoImg">
+            </div>
+            <ul class="nav-menu">
+                <li onclick="goToAbout()">회사소개</li>
+                <li onclick="goToProducts()">제품소개</li>
+            </ul>
+            <div class="search-container">
+                <input type="text" class="search-input" placeholder="제품 검색...">
+                <button class="search-btn">🔍</button>
+            </div>
+            <button class="login-btn" onclick="showLogin()">로그인</button>
+        </nav>
+    </header>
+
+    <main>
+        <section class="welcome-section">
+            <h1>NJ MEDI에 오신 것을 환영합니다</h1>
+            <p>최고 품질의 치과 전문 제품을 제공합니다</p>
+        </section>
+
+        <section class="featured-section">
+            <h2 class="section-title">추천 상품</h2>
+            <div class="products-grid">
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="./assets/images/Lyoplant.png" alt="Lyoplant" class="Lyoplant-photo">
+                    </div>
+                    <div class="product-info">
+                        <div class="product-name">Lyoplant</div>
+                        <div class="product-desc">Lyoplant 는 뉴질랜드 송아지에서 추출한 천연 콜라겐 재질의 멤브레인 입니다.</div>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-image">🔧</div>
+                    <div class="product-info">
+                        <div class="product-name">치과용 기구 세트</div>
+                        <div class="product-desc">전문의용 스테인리스 스틸 기구 세트입니다.</div>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-image">💊</div>
+                    <div class="product-info">
+                        <div class="product-name">치과 재료</div>
+                        <div class="product-desc">안전하고 효과적인 치과 전용 재료입니다.</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="contact-section">
+            <h2 class="section-title">Contact Us</h2>
+            <div class="contact-grid">
+                <div class="contact-item">
+                    <div class="contact-icon">📞</div>
+                    <div class="contact-info">
+                        <h3>전화번호</h3>
+                        <p>010-9945-2014</p>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <div class="contact-icon">📧</div>
+                    <div class="contact-info">
+                        <h3>이메일</h3>
+                        <p>info@njmedi.co.kr</p>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <div class="contact-icon">📍</div>
+                    <div class="contact-info">
+                        <h3>주소</h3>
+                        <p>경기도 용인시 수지고 죽전로 235</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
